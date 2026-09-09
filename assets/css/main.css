@@ -1454,7 +1454,7 @@ textarea {
 .scroll-percent {
   position: fixed;
   left: 1.25rem;
-  bottom: 5.5rem;
+  top: calc(var(--header-height) + 1rem);
   z-index: 900;
   width: 3rem;
   height: 3rem;
