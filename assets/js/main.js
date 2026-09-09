@@ -9,6 +9,10 @@
   var mobileNav = document.getElementById("mobile-nav");
   var mobileBackdrop = document.getElementById("mobile-nav-backdrop");
   var scrollTopBtn = document.getElementById("scroll-top");
+  var scrollPercentWrap = document.getElementById("scroll-percent");
+  var scrollPercentRing = document.getElementById("scroll-percent-ring");
+  var scrollPercentValue = document.getElementById("scroll-percent-value");
+  var SCROLL_RING_CIRC = 132; // matches stroke-dasharray on .scroll-percent__ring
   var contactForm = document.getElementById("contact-form");
   var projectsGrid = document.getElementById("projects-grid");
   var themesLoadMoreWrap = document.getElementById("themes-load-more-wrap");
@@ -176,6 +180,15 @@
 
     if (scrollTopBtn) {
       scrollTopBtn.classList.toggle("is-visible", y > 400);
+    }
+
+    if (scrollPercentWrap && scrollPercentRing && scrollPercentValue) {
+      var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      var pct = maxScroll > 0 ? Math.min(100, Math.max(0, Math.round((y / maxScroll) * 100))) : 0;
+      scrollPercentValue.textContent = pct + "%";
+      scrollPercentRing.style.strokeDashoffset =
+        SCROLL_RING_CIRC - (SCROLL_RING_CIRC * pct) / 100;
+      scrollPercentWrap.classList.toggle("is-visible", y > 100);
     }
 
     updateActiveNav();
