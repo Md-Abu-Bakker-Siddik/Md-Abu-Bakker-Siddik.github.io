@@ -39,6 +39,13 @@
       </nav>
 
       <div class="site-header__actions">
+        <div class="scroll-percent" id="scroll-percent" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <circle class="scroll-percent__track" cx="24" cy="24" r="21"/>
+            <circle class="scroll-percent__ring" id="scroll-percent-ring" cx="24" cy="24" r="21"/>
+          </svg>
+          <span class="scroll-percent__value" id="scroll-percent-value">0%</span>
+        </div>
         <a href="https://drive.google.com/file/d/1CKKIxE2TCt9tsE-pEQEUXBOUcQBXMaFa/view?usp=drive_link" class="btn btn--outline site-header__resume" target="_blank" rel="noopener noreferrer">Resume</a>
         <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
           <span></span>
@@ -891,13 +898,6 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </button>
 
-  <div class="scroll-percent" id="scroll-percent" aria-hidden="true">
-    <svg viewBox="0 0 48 48">
-      <circle class="scroll-percent__track" cx="24" cy="24" r="21"/>
-      <circle class="scroll-percent__ring" id="scroll-percent-ring" cx="24" cy="24" r="21"/>
-    </svg>
-    <span class="scroll-percent__value" id="scroll-percent-value">0%</span>
-  </div>
 
   <div class="whatsapp-widget" id="whatsapp-widget">
     <div class="whatsapp-widget__panel" id="whatsapp-panel" role="dialog" aria-label="WhatsApp chat" aria-hidden="true">

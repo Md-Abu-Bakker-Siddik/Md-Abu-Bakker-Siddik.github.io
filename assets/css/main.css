@@ -1452,12 +1452,10 @@ textarea {
 }
 
 .scroll-percent {
-  position: fixed;
-  left: 1.25rem;
-  top: calc(var(--header-height) + 1rem);
-  z-index: 900;
-  width: 3rem;
-  height: 3rem;
+  position: relative;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1465,15 +1463,6 @@ textarea {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-full);
   pointer-events: none;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(0.5rem);
-  transition: opacity var(--duration-normal) var(--ease-out), visibility var(--duration-normal) var(--ease-out), transform var(--duration-normal) var(--ease-out);
-}
-.scroll-percent.is-visible {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
 }
 .scroll-percent svg {
   position: absolute;
@@ -1499,7 +1488,7 @@ textarea {
 }
 .scroll-percent__value {
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.625rem;
   font-weight: 500;
   color: var(--color-text-strong);
 }

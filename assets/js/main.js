@@ -188,7 +188,6 @@
       scrollPercentValue.textContent = pct + "%";
       scrollPercentRing.style.strokeDashoffset =
         SCROLL_RING_CIRC - (SCROLL_RING_CIRC * pct) / 100;
-      scrollPercentWrap.classList.toggle("is-visible", y > 100);
     }
 
     updateActiveNav();
