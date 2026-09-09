@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="250" y="120" width="300" height="60" rx="10" fill="#1e40af" opacity="0.55"/>
+  <rect x="270" y="140" width="120" height="10" rx="5" fill="#93c5fd"/>
+  <rect x="270" y="158" width="70" height="8" rx="4" fill="#3b82f6"/>
+  <rect x="250" y="200" width="300" height="60" rx="10" fill="#1e40af" opacity="0.55"/>
+  <rect x="270" y="220" width="150" height="10" rx="5" fill="#93c5fd"/>
+  <rect x="270" y="238" width="90" height="8" rx="4" fill="#3b82f6"/>
+  <rect x="250" y="280" width="300" height="60" rx="10" fill="#1e40af" opacity="0.55"/>
+  <rect x="270" y="300" width="100" height="10" rx="5" fill="#93c5fd"/>
+  <rect x="270" y="318" width="120" height="8" rx="4" fill="#3b82f6"/>
+  <circle cx="510" cy="150" r="14" fill="#22d3ee"/>
+  <circle cx="510" cy="230" r="14" fill="#34d399"/>
+  <circle cx="510" cy="310" r="14" fill="#fbbf24"/>
+  <text x="400" y="450" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="14" letter-spacing="4">CATALYST PR · JOB BOARD</text>
+</svg>
