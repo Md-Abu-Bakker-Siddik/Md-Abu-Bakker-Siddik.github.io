@@ -718,6 +718,9 @@ textarea {
   line-height: 1.6;
 }
 
+#skills .section-header {
+  margin-bottom: var(--space-md);
+}
 .skills-nav {
   display: flex;
   justify-content: flex-end;
@@ -769,7 +772,7 @@ textarea {
 }
 @media (min-width: 1200px) {
   .skills-grid > .skill-card {
-    flex-basis: calc((100% - 3 * var(--space-lg)) / 4.3);
+    flex-basis: calc((100% - 2 * var(--space-lg)) / 3);
   }
 }
 
