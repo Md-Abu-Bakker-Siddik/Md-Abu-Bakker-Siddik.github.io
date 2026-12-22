@@ -373,6 +373,17 @@
     });
   }
 
+  var skillsGrid = document.querySelector(".skills-grid");
+  document.querySelectorAll("[data-skills-scroll]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      if (!skillsGrid) return;
+      var card = skillsGrid.querySelector(".skill-card");
+      var gap = parseInt(getComputedStyle(skillsGrid).columnGap, 10) || 24;
+      var step = card ? card.getBoundingClientRect().width + gap : 300;
+      skillsGrid.scrollBy({ left: parseInt(btn.getAttribute("data-skills-scroll"), 10) * step, behavior: "smooth" });
+    });
+  });
+
   if (contactForm) {
     contactForm.addEventListener("submit", function (e) {
       e.preventDefault();
