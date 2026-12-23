@@ -4,13 +4,59 @@
       <stop offset="0%" style="stop-color:#052e16"/>
       <stop offset="100%" style="stop-color:#0f172a"/>
     </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" style="stop-color:#4ade80;stop-opacity:.22"/>
+      <stop offset="100%" style="stop-color:#4ade80;stop-opacity:0"/>
+    </radialGradient>
   </defs>
   <rect width="800" height="500" fill="url(#bg)"/>
-  <path d="M 340 320 Q 340 180 470 150 Q 460 280 360 315 Z" fill="#4ade80" opacity="0.85"/>
-  <path d="M 350 310 Q 400 230 460 165" fill="none" stroke="#052e16" stroke-width="5"/>
-  <rect x="300" y="300" width="200" height="10" rx="5" fill="#22c55e"/>
-  <circle cx="300" cy="180" r="10" fill="#86efac"/>
-  <circle cx="520" cy="250" r="8" fill="#4ade80"/>
-  <circle cx="280" cy="250" r="6" fill="#22c55e"/>
-  <text x="400" y="450" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="14" letter-spacing="4">GREENLABS AU</text>
+  <circle cx="400" cy="240" r="300" fill="url(#glow)"/>
+  <!-- browser window -->
+  <rect x="140" y="70" width="520" height="340" rx="16" fill="#0b1020" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="140" y="70" width="520" height="40" rx="16" fill="#111827"/>
+  <rect x="140" y="96" width="520" height="14" fill="#111827"/>
+  <circle cx="164" cy="90" r="5" fill="#f87171"/>
+  <circle cx="182" cy="90" r="5" fill="#fbbf24"/>
+  <circle cx="200" cy="90" r="5" fill="#34d399"/>
+  <rect x="236" y="80" width="300" height="20" rx="10" fill="#ffffff" fill-opacity=".08"/>
+  <text x="386" y="94" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">greenlabsau.com</text>
+  <!-- site nav -->
+  <rect x="140" y="110" width="520" height="40" fill="#ffffff" fill-opacity=".04"/>
+  <text x="166" y="135" fill="#4ade80" font-family="Georgia,serif" font-size="15" font-weight="700">GreenLabs</text>
+  <rect x="470" y="126" width="34" height="6" rx="3" fill="#f8fafc" fill-opacity=".45"/>
+  <rect x="514" y="126" width="34" height="6" rx="3" fill="#f8fafc" fill-opacity=".45"/>
+  <rect x="562" y="120" width="72" height="18" rx="9" fill="#4ade80" fill-opacity=".9"/>
+  <rect x="166" y="164" width="468" height="62" rx="10" fill="#4ade80" fill-opacity=".16"/>
+  <rect x="182" y="180" width="150" height="10" rx="5" fill="#f8fafc" fill-opacity=".9"/>
+  <rect x="182" y="198" width="104" height="8" rx="4" fill="#f8fafc" fill-opacity=".45"/>
+  <rect x="530" y="184" width="88" height="24" rx="12" fill="#4ade80"/>
+  <rect x="166" y="240" width="108" height="146" rx="10" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="208" y="256" width="24" height="10" rx="2" fill="#e2e8f0" fill-opacity=".85"/>
+  <rect x="204" y="266" width="32" height="52" rx="6" fill="#4ade80" fill-opacity=".9"/>
+  <rect x="204" y="282" width="32" height="14" fill="#ffffff" fill-opacity=".85"/>
+  <rect x="178" y="332" width="70" height="7" rx="3" fill="#f8fafc" fill-opacity=".75"/>
+  <rect x="178" y="346" width="40" height="7" rx="3" fill="#4ade80"/>
+  <rect x="178" y="362" width="84" height="14" rx="7" fill="#ffffff" fill-opacity=".1"/>
+  <rect x="286" y="240" width="108" height="146" rx="10" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="328" y="256" width="24" height="10" rx="2" fill="#e2e8f0" fill-opacity=".85"/>
+  <rect x="324" y="266" width="32" height="52" rx="6" fill="#a3e635" fill-opacity=".9"/>
+  <rect x="324" y="282" width="32" height="14" fill="#ffffff" fill-opacity=".85"/>
+  <rect x="298" y="332" width="70" height="7" rx="3" fill="#f8fafc" fill-opacity=".75"/>
+  <rect x="298" y="346" width="40" height="7" rx="3" fill="#4ade80"/>
+  <rect x="298" y="362" width="84" height="14" rx="7" fill="#ffffff" fill-opacity=".1"/>
+  <rect x="406" y="240" width="108" height="146" rx="10" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="448" y="256" width="24" height="10" rx="2" fill="#e2e8f0" fill-opacity=".85"/>
+  <rect x="444" y="266" width="32" height="52" rx="6" fill="#4ade80" fill-opacity=".9"/>
+  <rect x="444" y="282" width="32" height="14" fill="#ffffff" fill-opacity=".85"/>
+  <rect x="418" y="332" width="70" height="7" rx="3" fill="#f8fafc" fill-opacity=".75"/>
+  <rect x="418" y="346" width="40" height="7" rx="3" fill="#4ade80"/>
+  <rect x="418" y="362" width="84" height="14" rx="7" fill="#ffffff" fill-opacity=".1"/>
+  <rect x="526" y="240" width="108" height="146" rx="10" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="568" y="256" width="24" height="10" rx="2" fill="#e2e8f0" fill-opacity=".85"/>
+  <rect x="564" y="266" width="32" height="52" rx="6" fill="#a3e635" fill-opacity=".9"/>
+  <rect x="564" y="282" width="32" height="14" fill="#ffffff" fill-opacity=".85"/>
+  <rect x="538" y="332" width="70" height="7" rx="3" fill="#f8fafc" fill-opacity=".75"/>
+  <rect x="538" y="346" width="40" height="7" rx="3" fill="#4ade80"/>
+  <rect x="538" y="362" width="84" height="14" rx="7" fill="#ffffff" fill-opacity=".1"/>
+  <text x="400" y="452" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" letter-spacing="4">GREENLABS AU</text>
 </svg>

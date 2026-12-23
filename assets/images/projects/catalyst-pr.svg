@@ -1,22 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#1e3a8a"/>
+      <stop offset="0%" style="stop-color:#0c2d5e"/>
       <stop offset="100%" style="stop-color:#0f172a"/>
     </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:.22"/>
+      <stop offset="100%" style="stop-color:#38bdf8;stop-opacity:0"/>
+    </radialGradient>
   </defs>
   <rect width="800" height="500" fill="url(#bg)"/>
-  <rect x="250" y="120" width="300" height="60" rx="10" fill="#1e40af" opacity="0.55"/>
-  <rect x="270" y="140" width="120" height="10" rx="5" fill="#93c5fd"/>
-  <rect x="270" y="158" width="70" height="8" rx="4" fill="#3b82f6"/>
-  <rect x="250" y="200" width="300" height="60" rx="10" fill="#1e40af" opacity="0.55"/>
-  <rect x="270" y="220" width="150" height="10" rx="5" fill="#93c5fd"/>
-  <rect x="270" y="238" width="90" height="8" rx="4" fill="#3b82f6"/>
-  <rect x="250" y="280" width="300" height="60" rx="10" fill="#1e40af" opacity="0.55"/>
-  <rect x="270" y="300" width="100" height="10" rx="5" fill="#93c5fd"/>
-  <rect x="270" y="318" width="120" height="8" rx="4" fill="#3b82f6"/>
-  <circle cx="510" cy="150" r="14" fill="#22d3ee"/>
-  <circle cx="510" cy="230" r="14" fill="#34d399"/>
-  <circle cx="510" cy="310" r="14" fill="#fbbf24"/>
-  <text x="400" y="450" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="14" letter-spacing="4">CATALYST PR · JOB BOARD</text>
+  <circle cx="400" cy="240" r="300" fill="url(#glow)"/>
+  <!-- browser window -->
+  <rect x="140" y="70" width="520" height="340" rx="16" fill="#0b1020" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="140" y="70" width="520" height="40" rx="16" fill="#111827"/>
+  <rect x="140" y="96" width="520" height="14" fill="#111827"/>
+  <circle cx="164" cy="90" r="5" fill="#f87171"/>
+  <circle cx="182" cy="90" r="5" fill="#fbbf24"/>
+  <circle cx="200" cy="90" r="5" fill="#34d399"/>
+  <rect x="236" y="80" width="300" height="20" rx="10" fill="#ffffff" fill-opacity=".08"/>
+  <text x="386" y="94" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">catalyst-pr.com</text>
+  <!-- site nav -->
+  <rect x="140" y="110" width="520" height="40" fill="#ffffff" fill-opacity=".04"/>
+  <text x="166" y="135" fill="#38bdf8" font-family="Georgia,serif" font-size="15" font-weight="700">Catalyst PR</text>
+  <rect x="470" y="126" width="34" height="6" rx="3" fill="#f8fafc" fill-opacity=".45"/>
+  <rect x="514" y="126" width="34" height="6" rx="3" fill="#f8fafc" fill-opacity=".45"/>
+  <rect x="562" y="120" width="72" height="18" rx="9" fill="#38bdf8" fill-opacity=".9"/>
+  <rect x="166" y="164" width="468" height="40" rx="10" fill="#ffffff" fill-opacity=".08"/>
+  <rect x="182" y="178" width="200" height="12" rx="6" fill="#f8fafc" fill-opacity=".7"/>
+  <rect x="548" y="174" width="72" height="20" rx="10" fill="#38bdf8"/>
+  <rect x="166" y="216" width="468" height="36" rx="8" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="180" y="225" width="18" height="18" rx="5" fill="#38bdf8" fill-opacity=".85"/>
+  <rect x="208" y="226" width="150" height="7" rx="3" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="208" y="238" width="90" height="5" rx="2" fill="#f8fafc" fill-opacity=".35"/>
+  <rect x="470" y="226" width="60" height="16" rx="8" fill="#22c55e" fill-opacity=".2"/>
+  <rect x="540" y="226" width="80" height="16" rx="8" fill="#38bdf8" fill-opacity=".9"/>
+  <rect x="166" y="260" width="468" height="36" rx="8" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="180" y="269" width="18" height="18" rx="5" fill="#38bdf8" fill-opacity=".85"/>
+  <rect x="208" y="270" width="138" height="7" rx="3" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="208" y="282" width="90" height="5" rx="2" fill="#f8fafc" fill-opacity=".35"/>
+  <rect x="470" y="270" width="60" height="16" rx="8" fill="#22c55e" fill-opacity=".2"/>
+  <rect x="540" y="270" width="80" height="16" rx="8" fill="#38bdf8" fill-opacity=".9"/>
+  <rect x="166" y="304" width="468" height="36" rx="8" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="180" y="313" width="18" height="18" rx="5" fill="#38bdf8" fill-opacity=".85"/>
+  <rect x="208" y="314" width="126" height="7" rx="3" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="208" y="326" width="90" height="5" rx="2" fill="#f8fafc" fill-opacity=".35"/>
+  <rect x="470" y="314" width="60" height="16" rx="8" fill="#22c55e" fill-opacity=".2"/>
+  <rect x="540" y="314" width="80" height="16" rx="8" fill="#38bdf8" fill-opacity=".9"/>
+  <rect x="166" y="348" width="468" height="36" rx="8" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="180" y="357" width="18" height="18" rx="5" fill="#38bdf8" fill-opacity=".85"/>
+  <rect x="208" y="358" width="114" height="7" rx="3" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="208" y="370" width="90" height="5" rx="2" fill="#f8fafc" fill-opacity=".35"/>
+  <rect x="470" y="358" width="60" height="16" rx="8" fill="#22c55e" fill-opacity=".2"/>
+  <rect x="540" y="358" width="80" height="16" rx="8" fill="#38bdf8" fill-opacity=".9"/>
+  <text x="400" y="452" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" letter-spacing="4">CATALYST PR · JOB BOARD</text>
 </svg>

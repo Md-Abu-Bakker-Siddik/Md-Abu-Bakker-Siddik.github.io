@@ -1,17 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#451a03"/>
+      <stop offset="0%" style="stop-color:#431407"/>
       <stop offset="100%" style="stop-color:#0f172a"/>
     </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" style="stop-color:#fb923c;stop-opacity:.22"/>
+      <stop offset="100%" style="stop-color:#fb923c;stop-opacity:0"/>
+    </radialGradient>
   </defs>
   <rect width="800" height="500" fill="url(#bg)"/>
-  <polygon points="400,120 520,220 280,220" fill="#f59e0b"/>
-  <rect x="310" y="220" width="180" height="120" fill="#fbbf24" opacity="0.85"/>
-  <rect x="370" y="260" width="60" height="80" rx="4" fill="#451a03"/>
-  <polygon points="560,180 620,230 500,230" fill="#fb923c" opacity="0.7"/>
-  <rect x="515" y="230" width="90" height="80" fill="#fdba74" opacity="0.6"/>
-  <polygon points="240,190 295,235 185,235" fill="#fb923c" opacity="0.7"/>
-  <rect x="200" y="235" width="80" height="75" fill="#fdba74" opacity="0.6"/>
-  <text x="400" y="450" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="14" letter-spacing="4">THIRTYDAY HOMES</text>
+  <circle cx="400" cy="240" r="300" fill="url(#glow)"/>
+  <!-- browser window -->
+  <rect x="140" y="70" width="520" height="340" rx="16" fill="#0b1020" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="140" y="70" width="520" height="40" rx="16" fill="#111827"/>
+  <rect x="140" y="96" width="520" height="14" fill="#111827"/>
+  <circle cx="164" cy="90" r="5" fill="#f87171"/>
+  <circle cx="182" cy="90" r="5" fill="#fbbf24"/>
+  <circle cx="200" cy="90" r="5" fill="#34d399"/>
+  <rect x="236" y="80" width="300" height="20" rx="10" fill="#ffffff" fill-opacity=".08"/>
+  <text x="386" y="94" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">thirtydayhomes.com</text>
+  <!-- site nav -->
+  <rect x="140" y="110" width="520" height="40" fill="#ffffff" fill-opacity=".04"/>
+  <text x="166" y="135" fill="#fb923c" font-family="Georgia,serif" font-size="15" font-weight="700">ThirtyDay Homes</text>
+  <rect x="470" y="126" width="34" height="6" rx="3" fill="#f8fafc" fill-opacity=".45"/>
+  <rect x="514" y="126" width="34" height="6" rx="3" fill="#f8fafc" fill-opacity=".45"/>
+  <rect x="562" y="120" width="72" height="18" rx="9" fill="#fb923c" fill-opacity=".9"/>
+  <rect x="166" y="164" width="468" height="36" rx="18" fill="#ffffff" fill-opacity=".92"/>
+  <rect x="186" y="178" width="120" height="8" rx="4" fill="#431407" fill-opacity=".45"/>
+  <rect x="560" y="170" width="64" height="24" rx="12" fill="#fb923c"/>
+  <rect x="166" y="214" width="146" height="172" rx="10" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="166" y="214" width="146" height="86" rx="10" fill="#fb923c" fill-opacity=".22"/>
+  <path d="M213 262 L239 240 L265 262 Z" fill="#fb923c"/>
+  <rect x="219" y="262" width="40" height="26" fill="#fb923c" fill-opacity=".85"/>
+  <rect x="233" y="272" width="12" height="16" fill="#ffffff" fill-opacity=".85"/>
+  <rect x="178" y="312" width="96" height="8" rx="4" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="178" y="328" width="64" height="6" rx="3" fill="#f8fafc" fill-opacity=".4"/>
+  <rect x="178" y="352" width="54" height="18" rx="9" fill="#facc15" fill-opacity=".9"/>
+  <rect x="260" y="356" width="40" height="10" rx="5" fill="#f8fafc" fill-opacity=".5"/>
+  <rect x="324" y="214" width="146" height="172" rx="10" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="324" y="214" width="146" height="86" rx="10" fill="#fb923c" fill-opacity=".22"/>
+  <path d="M371 262 L397 240 L423 262 Z" fill="#fb923c"/>
+  <rect x="377" y="262" width="40" height="26" fill="#fb923c" fill-opacity=".85"/>
+  <rect x="391" y="272" width="12" height="16" fill="#ffffff" fill-opacity=".85"/>
+  <rect x="336" y="312" width="96" height="8" rx="4" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="336" y="328" width="64" height="6" rx="3" fill="#f8fafc" fill-opacity=".4"/>
+  <rect x="336" y="352" width="54" height="18" rx="9" fill="#facc15" fill-opacity=".9"/>
+  <rect x="418" y="356" width="40" height="10" rx="5" fill="#f8fafc" fill-opacity=".5"/>
+  <rect x="482" y="214" width="146" height="172" rx="10" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="482" y="214" width="146" height="86" rx="10" fill="#fb923c" fill-opacity=".22"/>
+  <path d="M529 262 L555 240 L581 262 Z" fill="#fb923c"/>
+  <rect x="535" y="262" width="40" height="26" fill="#fb923c" fill-opacity=".85"/>
+  <rect x="549" y="272" width="12" height="16" fill="#ffffff" fill-opacity=".85"/>
+  <rect x="494" y="312" width="96" height="8" rx="4" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="494" y="328" width="64" height="6" rx="3" fill="#f8fafc" fill-opacity=".4"/>
+  <rect x="494" y="352" width="54" height="18" rx="9" fill="#facc15" fill-opacity=".9"/>
+  <rect x="576" y="356" width="40" height="10" rx="5" fill="#f8fafc" fill-opacity=".5"/>
+  <text x="400" y="452" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" letter-spacing="4">THIRTYDAY HOMES</text>
 </svg>

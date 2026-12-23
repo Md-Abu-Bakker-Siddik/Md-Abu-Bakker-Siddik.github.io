@@ -1,18 +1,63 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#312e81"/>
+      <stop offset="0%" style="stop-color:#1e1b4b"/>
       <stop offset="100%" style="stop-color:#0f172a"/>
     </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" style="stop-color:#818cf8;stop-opacity:.22"/>
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:0"/>
+    </radialGradient>
   </defs>
   <rect width="800" height="500" fill="url(#bg)"/>
-  <polygon points="400,140 470,180 470,260 400,300 330,260 330,180" fill="none" stroke="#818cf8" stroke-width="6"/>
-  <circle cx="400" cy="140" r="12" fill="#a5b4fc"/>
-  <circle cx="470" cy="180" r="12" fill="#22d3ee"/>
-  <circle cx="470" cy="260" r="12" fill="#a5b4fc"/>
-  <circle cx="400" cy="300" r="12" fill="#22d3ee"/>
-  <circle cx="330" cy="260" r="12" fill="#a5b4fc"/>
-  <circle cx="330" cy="180" r="12" fill="#22d3ee"/>
-  <circle cx="400" cy="220" r="18" fill="#6366f1"/>
-  <text x="400" y="450" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="14" letter-spacing="4">COMPOUNDWIKI</text>
+  <circle cx="400" cy="240" r="300" fill="url(#glow)"/>
+  <!-- browser window -->
+  <rect x="140" y="70" width="520" height="340" rx="16" fill="#0b1020" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="140" y="70" width="520" height="40" rx="16" fill="#111827"/>
+  <rect x="140" y="96" width="520" height="14" fill="#111827"/>
+  <circle cx="164" cy="90" r="5" fill="#f87171"/>
+  <circle cx="182" cy="90" r="5" fill="#fbbf24"/>
+  <circle cx="200" cy="90" r="5" fill="#34d399"/>
+  <rect x="236" y="80" width="300" height="20" rx="10" fill="#ffffff" fill-opacity=".08"/>
+  <text x="386" y="94" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">compoundwiki.com</text>
+  <!-- site nav -->
+  <rect x="140" y="110" width="520" height="40" fill="#ffffff" fill-opacity=".04"/>
+  <text x="166" y="135" fill="#818cf8" font-family="Georgia,serif" font-size="15" font-weight="700">CompoundWiki</text>
+  <rect x="470" y="126" width="34" height="6" rx="3" fill="#f8fafc" fill-opacity=".45"/>
+  <rect x="514" y="126" width="34" height="6" rx="3" fill="#f8fafc" fill-opacity=".45"/>
+  <rect x="562" y="120" width="72" height="18" rx="9" fill="#818cf8" fill-opacity=".9"/>
+  <rect x="166" y="164" width="140" height="222" rx="10" fill="#ffffff" fill-opacity=".06"/>
+  <rect x="180" y="180" width="100" height="8" rx="4" fill="#f8fafc" fill-opacity="0.45"/>
+  <rect x="180" y="210" width="86" height="8" rx="4" fill="#818cf8" fill-opacity="0.95"/>
+  <rect x="180" y="240" width="72" height="8" rx="4" fill="#f8fafc" fill-opacity="0.45"/>
+  <rect x="180" y="270" width="100" height="8" rx="4" fill="#f8fafc" fill-opacity="0.45"/>
+  <rect x="180" y="300" width="86" height="8" rx="4" fill="#f8fafc" fill-opacity="0.45"/>
+  <rect x="180" y="330" width="72" height="8" rx="4" fill="#f8fafc" fill-opacity="0.45"/>
+  <rect x="318" y="164" width="316" height="34" rx="10" fill="#ffffff" fill-opacity=".9"/>
+  <rect x="332" y="177" width="150" height="8" rx="4" fill="#1e1b4b" fill-opacity=".4"/>
+  <rect x="318" y="210" width="154" height="80" rx="10" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="330" y="224" width="80" height="8" rx="4" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="430" y="220" width="30" height="18" rx="9" fill="#34d399"/>
+  <text x="445" y="233" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-size="11" font-weight="700">A</text>
+  <rect x="330" y="246" width="120" height="5" rx="2" fill="#f8fafc" fill-opacity=".3"/>
+  <rect x="330" y="258" width="96" height="5" rx="2" fill="#f8fafc" fill-opacity=".3"/>
+  <rect x="480" y="210" width="154" height="80" rx="10" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="492" y="224" width="80" height="8" rx="4" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="592" y="220" width="30" height="18" rx="9" fill="#818cf8"/>
+  <text x="607" y="233" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-size="11" font-weight="700">B</text>
+  <rect x="492" y="246" width="120" height="5" rx="2" fill="#f8fafc" fill-opacity=".3"/>
+  <rect x="492" y="258" width="96" height="5" rx="2" fill="#f8fafc" fill-opacity=".3"/>
+  <rect x="318" y="300" width="154" height="80" rx="10" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="330" y="314" width="80" height="8" rx="4" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="430" y="310" width="30" height="18" rx="9" fill="#34d399"/>
+  <text x="445" y="323" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-size="11" font-weight="700">A</text>
+  <rect x="330" y="336" width="120" height="5" rx="2" fill="#f8fafc" fill-opacity=".3"/>
+  <rect x="330" y="348" width="96" height="5" rx="2" fill="#f8fafc" fill-opacity=".3"/>
+  <rect x="480" y="300" width="154" height="80" rx="10" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="492" y="314" width="80" height="8" rx="4" fill="#f8fafc" fill-opacity=".85"/>
+  <rect x="592" y="310" width="30" height="18" rx="9" fill="#818cf8"/>
+  <text x="607" y="323" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-size="11" font-weight="700">C</text>
+  <rect x="492" y="336" width="120" height="5" rx="2" fill="#f8fafc" fill-opacity=".3"/>
+  <rect x="492" y="348" width="96" height="5" rx="2" fill="#f8fafc" fill-opacity=".3"/>
+  <text x="400" y="452" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" letter-spacing="4">COMPOUNDWIKI</text>
 </svg>
